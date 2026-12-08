@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Палитра</string>
+    <string name="subtitle">Коснись оттенка, чтобы скопировать HEX</string>
+    <string name="shuffle">Перемешать</string>
+    <string name="copied">Скопировано %1$s</string>
+    <string name="name_magnolia">Магнолия</string>
+    <string name="name_wisteria">Глициния</string>
+    <string name="name_iris">Ирис</string>
+    <string name="name_plum">Слива</string>
+    <string name="name_ink">Черника</string>
+    <string name="name_lagoon">Лагуна</string>
+    <string name="name_sage">Шалфей</string>
+    <string name="name_pear">Груша</string>
+    <string name="name_sand">Песок</string>
+    <string name="name_apricot">Абрикос</string>
+    <string name="name_clay">Глина</string>
+    <string name="name_garnet">Гранат</string>
+</resources>

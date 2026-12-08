@@ -1,0 +1,19 @@
+<resources>
+    <color name="paper">#F8F3ED</color>
+    <color name="surface">#FFFCF8</color>
+    <color name="text_primary">#271F2D</color>
+    <color name="text_secondary">#675967</color>
+    <color name="accent">#553A57</color>
+    <color name="magnolia">#EAC3CF</color>
+    <color name="wisteria">#B0A0C9</color>
+    <color name="iris">#786DAD</color>
+    <color name="plum">#5D426B</color>
+    <color name="ink">#36375A</color>
+    <color name="lagoon">#438582</color>
+    <color name="sage">#A8B49A</color>
+    <color name="pear">#D2DB9C</color>
+    <color name="sand">#EBD8AE</color>
+    <color name="apricot">#EBA87C</color>
+    <color name="clay">#BA6758</color>
+    <color name="garnet">#793C50</color>
+</resources>
